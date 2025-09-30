@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManager.Api", "TaskManager.Api\TaskManager.Api.csproj", "{D0606BFF-01C2-4DA1-9613-1276EEDC1005}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{2D26DDB5-969A-4716-9784-EE2956D452C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Q10.TaskManager.Infrastructure", "Infrastructure\Q10.TaskManager.Infrastructure.csproj", "{0056858A-CA33-4F37-85E8-754B7908950B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0606BFF-01C2-4DA1-9613-1276EEDC1005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0606BFF-01C2-4DA1-9613-1276EEDC1005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0606BFF-01C2-4DA1-9613-1276EEDC1005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0606BFF-01C2-4DA1-9613-1276EEDC1005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0056858A-CA33-4F37-85E8-754B7908950B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0056858A-CA33-4F37-85E8-754B7908950B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0056858A-CA33-4F37-85E8-754B7908950B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0056858A-CA33-4F37-85E8-754B7908950B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A20CF309-BD74-4A2B-AAD7-D99243EEBC1A}
+	EndGlobalSection
+EndGlobal
